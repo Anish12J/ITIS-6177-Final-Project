@@ -102,7 +102,7 @@ Server URL:
 Use Postman → form-data:
 
     Key: image
-    Type: File
+    Type: File (Should be less than 20MB and either of the following types: .jpeg/jpg/png/gif/webp/tif)
     Value: <your image>
 
 ------------------------------------------------------------------------
@@ -130,7 +130,7 @@ Body → Raw JSON
 POST → form-data:
 
     Key: image
-    Type: File
+    Type: File (Should be less than 20MB and either of the following types: .jpeg/jpg/png/gif/webp/tif)
 
 ------------------------------------------------------------------------
 
@@ -179,6 +179,7 @@ Paste:
 
     AZURE_ENDPOINT=<your-endpoint>
     AZURE_KEY=<your-key>
+    PORT
 
 Save → CTRL + O → ENTER → CTRL + X
 
